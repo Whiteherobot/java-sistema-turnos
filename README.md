@@ -63,3 +63,7 @@ y no tenía `pom.xml`. En 2026 se completó a partir de esa idea.
 ## Autor
 
 Michael Lata ([@Whiteherobot](https://github.com/Whiteherobot)). Licencia MIT.
+
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
